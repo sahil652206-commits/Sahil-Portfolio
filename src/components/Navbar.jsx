@@ -14,7 +14,7 @@ function Navbar() {
     <nav className="navbar">
 
       <a href="#home" className="logo" onClick={closeMenu}>
-        Sahil<span>.dev</span>
+        Sahil<span>Deshmukh</span>
       </a>
 
       <div className={`nav-links ${menuOpen ? 'active' : ''}`}>
